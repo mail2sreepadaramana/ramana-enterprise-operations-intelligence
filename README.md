@@ -6,6 +6,10 @@ A compliance-ready, browser-native Enterprise Operations Intelligence Platform b
 
 **Live Demo:** https://mail2sreepadaramana.github.io/ramana-enterprise-operations-intelligence/
 
+## Preview
+![EOIP Process Mining & Dashboard](docs/screenshot.png)
+![EOIP 3-Way Invoice Matching Queue](docs/screenshot-1.png)
+
 ## Core Modules
 1. **Operations Overview** - Executive KPIs and throughput snapshot.
 2. **Invoice Queue** - Deterministic 3-way matching engine (`packages/invoice-matching/matcher.ts`: PO vs. GR vs. Invoice, price tolerance, missing GR, currency mismatch).
