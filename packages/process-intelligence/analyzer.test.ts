@@ -104,7 +104,7 @@ describe("analyzeEventLogs", () => {
 
   it("handles an empty event log gracefully without NaN or crashing", () => {
     const report = analyzeEventLogs([]);
-    expect(report.totalCases).toBe(1); // fallback divisor in analyzer.ts
+    expect(report.totalCases).toBe(0);
     expect(report.avgLeadTimeHours).toBe(0);
     expect(report.avgProcessTimeHours).toBe(0);
     expect(report.flowEfficiencyRatio).toBe(0);
